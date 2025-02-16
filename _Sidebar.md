@@ -1,8 +1,16 @@
 <ul>
-  <li>Home
+  <li>[[Home|Home]]
     <ul>
-      <li>[Graphical Specifications](https://github.com/dragonmushu3/SurvivalHorror1/wiki/Graphical-Specifications)</li>
-      <li>Sub-page two</li>
+      <li>[[Graphical Specifications|Graphical Specifications]]
+        <ul>
+          <li>[[3D Graphics Fundamentals|3D Graphics Fundamentals]]</li>
+          <li>[[The Static Mesh Asset Creation|The Static Mesh Asset Creation]]</li>
+      </li>
     </ul>
-</li>
+    <ul>
+      <li>[[Scenario|Scenario]]
+      </li>
+    </ul>
+  </li>
 </ul>
+
