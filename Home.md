@@ -10,3 +10,5 @@ Here are a few links to useful resources:
 ODT template file:
 [Black_Death_Template.odt](https://github.com/user-attachments/files/18816403/Black_Death_Template.odt)
 [Black_Death_Template.pdf](https://github.com/user-attachments/files/18816405/Black_Death_Template.pdf)
+
+https://github.com/dragonmushu3/SurvivalHorror1/wiki/3D-Graphics-Fundamentals
